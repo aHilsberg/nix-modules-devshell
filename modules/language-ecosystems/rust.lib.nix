@@ -99,12 +99,23 @@
             config = lib.mkIf config.rust.enable {
                 packages = [
                     pkgs.rustc
+                    # Keep rustup available without shadowing the Nix toolchain or its completions.
+                    (lib.setPrio 100 pkgs.rustup)
                     pkgs.cargo
                     pkgs.clippy
                     pkgs.rustfmt
                     pkgs.cargo-expand
+
+                    pkgs.stdenv.cc
                 ]
                 ++ lib.optionals config.rust.testing.snapshots [ pkgs.cargo-insta ];
+
+                env = [
+                    {
+                        name = "RUST_SRC_PATH";
+                        value = "${pkgs.rustPlatform.rustLibSrc}";
+                    }
+                ];
 
                 formatting.treefmt.programs.rustfmt = {
                     enable = true;
