@@ -5,10 +5,18 @@ type: reference
 topic:
     - python
     - formatting
-last-substantial-update: "2026-10-18"
+    - type-checking
+last-substantial-update: "2026-12-07"
 ---
 
 # Python Module {#python}
+
+Enabling `python.enable` provides a Python interpreter and the ty type checker in the development shell.
+The interpreter can be selected with `python.package`, and dependencies added with `python.extraPackages`.
+
+## Type Checking {#python-type-checking}
+
+Run `ty check` to type-check the project, or `ty check path/to/file.py` to check a specific file.
 
 ## Formatting {#python-formatting}
 

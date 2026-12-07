@@ -125,7 +125,7 @@ nix run .#generate-nix-managed-files
 | `xml`      | XML/RESX formatting with Prettier plugin-xml                                                  |
 | `docker`   | Dockerfile formatting with dockerfmt                                                          |
 | `nix`      | Nix formatting (nixfmt) and linting (deadnix)                                                 |
-| `python`   | Python interpreter environment, Ruff lint fixes and formatting                                |
+| `python`   | Python interpreter environment, ty type checker, Ruff lint fixes and formatting               |
 | `rust`     | Rust compiler, Cargo, Clippy, rustfmt, and other tooling                                      |
 
 ## References / Projects that have been build upon

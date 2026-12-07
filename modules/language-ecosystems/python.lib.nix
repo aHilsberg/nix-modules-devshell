@@ -117,6 +117,7 @@
             config = lib.mkIf config.python.enable {
                 packages = [
                     (config.python.package.withPackages config.python.extraPackages)
+                    pkgs.ty
                 ];
 
                 formatting.treefmt.programs = {
