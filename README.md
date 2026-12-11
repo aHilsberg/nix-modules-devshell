@@ -124,6 +124,7 @@ nix run .#generate-nix-managed-files
 | `yaml`     | YAML formatting with deno                                                                     |
 | `xml`      | XML/RESX formatting with Prettier plugin-xml                                                  |
 | `docker`   | Dockerfile formatting with dockerfmt                                                          |
+| `go`       | Go toolchain, gopls, golangci-lint with Go Critic, and gofumpt formatting                     |
 | `nix`      | Nix formatting (nixfmt) and linting (deadnix)                                                 |
 | `python`   | Python interpreter environment, ty type checker, Ruff lint fixes and formatting               |
 | `rust`     | Rust compiler, Cargo, Clippy, rustfmt, and other tooling                                      |

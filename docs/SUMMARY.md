@@ -9,6 +9,7 @@
 
 - [.NET module](modules/Dotnet.md)
 - [Docker module](modules/Docker.md)
+- [Go module](modules/Go.md)
 - [JSON module](modules/Json.md)
 - [Markdown module](modules/Markdown.md)
 - [Nix module](modules/Nix.md)

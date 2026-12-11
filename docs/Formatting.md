@@ -50,6 +50,7 @@ Since we use Nix, `treefmt-nix` enables:
 
 | Module                          | Formatter                            | EditorConfig handling |
 | ------------------------------- | ------------------------------------ | --------------------- |
+| [Go](modules/Go.md)             | gofumpt                              | Not supported         |
 | [Nix](modules/Nix.md)           | nixfmt or Alejandra; deadnix linting | Build-time mapping    |
 | [Python](modules/Python.md)     | Ruff lint fixes and formatting       | Build-time mapping    |
 | [Rust](modules/Rust.md)         | rustfmt                              | Build-time mapping    |
@@ -62,7 +63,7 @@ Since we use Nix, `treefmt-nix` enables:
 
 ### EditorConfig {#editorconfig}
 
-Every language-stack formatter honors at least part of the project's `.editorconfig`. **Common EditorConfig settings** that are supported by most formatters are:
+Most language-stack formatters honor at least part of the project's `.editorconfig`. **Common EditorConfig settings** include:
 
 - `indent_style`
 - `indent_size`

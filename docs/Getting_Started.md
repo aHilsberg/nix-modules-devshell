@@ -146,6 +146,7 @@ The devshell supports various language and tool modules that can be enabled:
 | [`yaml`](./modules/Yaml.md)         | YAML formatting with Prettier                           |
 | [`xml`](./modules/Xml.md)           | XML formatting with Prettier (plugin-xml)               |
 | [`docker`](./modules/Docker.md)     | Dockerfile formatting with dockerfmt                    |
+| [`go`](./modules/Go.md)             | Go toolchain, gopls, golangci-lint, and gofumpt           |
 | [`nix`](./modules/Nix.md)           | Nix formatting with nixfmt and deadnix                  |
 | [`rust`](./modules/Rust.md)         | Rust compiler, Cargo, Clippy, rustfmt, and cargo-expand |
 
